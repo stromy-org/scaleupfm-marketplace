@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier; DO NOT edit manually.
-_commit: v1.3.5
+_commit: v1.3.7
 _src_path: gh:stromy-org/claude-marketplace-template
 author_name: William Masquelier
 client_name: ScaleUp Financial Management
@@ -9,4 +9,5 @@ marketplace_name: ScaleUp Financial Management Plugin Marketplace
 marketplace_slug: scaleupfm-marketplace
 plugin_description: 'Claude Code plugin for ScaleUp Financial Management branded deliverables:
     stromy-format rendering, asset-editor and feedback'
+plugin_name: scaleupfm
 plugin_slug: scaleupfm-plugin
